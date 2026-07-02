@@ -2,7 +2,6 @@ class Giv < Formula
   desc "Pure Rust terminal UI for visualizing and operating on Git repositories"
   homepage "https://github.com/shogoisaji/giv"
   license "MIT"
-  depends_on "git"
 
   on_macos do
     on_arm do
